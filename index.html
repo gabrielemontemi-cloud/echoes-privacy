@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Echoes - Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --muted: #9aa4b2;
+      --text: #f5f7fb;
+      --accent: #6ea8fe;
+      --border: #2a3140;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, #0d1016 0%, #131823 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 32px 16px;
+    }
+
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .lang-picker {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 15px;
+      outline: none;
+    }
+
+    .card {
+      background: rgba(23, 26, 33, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.28);
+      backdrop-filter: blur(8px);
+    }
+
+    h1 {
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.05;
+      margin: 0 0 8px;
+    }
+
+    .updated {
+      color: var(--muted);
+      margin-bottom: 28px;
+      font-size: 15px;
+    }
+
+    section + section {
+      margin-top: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 20px;
+      margin: 0 0 10px;
+    }
+
+    p {
+      margin: 0;
+      color: #e6ebf3;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .footer-note {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 640px) {
+      .card { padding: 22px 18px; border-radius: 18px; }
+      .topbar { align-items: stretch; }
+      .lang-picker { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">Echoes</div>
+      <select id="languageSelect" class="lang-picker" aria-label="Select language">
+        <option value="en">English</option>
+        <option value="it">Italiano</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+      </select>
+    </div>
+
+    <main class="card">
+      <h1 id="title"></h1>
+      <div class="updated" id="updated"></div>
+
+      <section>
+        <h2 id="overviewTitle"></h2>
+        <p id="overviewBody"></p>
+      </section>
+
+      <section>
+        <h2 id="dataCollectionTitle"></h2>
+        <p id="dataCollectionBody"></p>
+      </section>
+
+      <section>
+        <h2 id="microphoneTitle"></h2>
+        <p id="microphoneBody"></p>
+      </section>
+
+      <section>
+        <h2 id="locationTitle"></h2>
+        <p id="locationBody"></p>
+      </section>
+
+      <section>
+        <h2 id="icloudTitle"></h2>
+        <p id="icloudBody"></p>
+      </section>
+
+      <section>
+        <h2 id="deletionTitle"></h2>
+        <p id="deletionBody"></p>
+      </section>
+
+      <section>
+        <h2 id="contactTitle"></h2>
+        <p id="contactBody"></p>
+      </section>
+    </main>
+
+    <div class="footer-note">Multilingual static HTML page for GitHub Pages.</div>
+  </div>
+
+  <script>
+    const translations = {
+      en: {
+        title: 'Privacy Policy - Echoes',
+        updated: 'Last updated: March 2026',
+        overviewTitle: 'Overview',
+        overviewBody: 'Echoes is designed with privacy as a core principle. Your voice memories are yours alone.',
+        dataCollectionTitle: 'Data collection',
+        dataCollectionBody: 'Echoes does not collect, transmit, or share any personal data with third parties. We do not use analytics, advertising SDKs, or tracking tools of any kind.',
+        microphoneTitle: 'Microphone',
+        microphoneBody: 'Echoes uses the microphone solely to record voice memos at your explicit request. Audio files are stored locally on your device and are never uploaded to external servers.',
+        locationTitle: 'Location',
+        locationBody: 'Echoes uses GPS to anchor your voice memos to a specific place. Location data is stored locally on your device and is never transmitted outside the app.',
+        icloudTitle: 'iCloud',
+        icloudBody: 'If you have iCloud enabled on your device, Echoes may use your private iCloud storage to back up your data. This data is accessible only to you and is governed by Apple\'s privacy policy.',
+        deletionTitle: 'Data deletion',
+        deletionBody: 'You can delete any Echo at any time from within the app. Uninstalling the app removes all locally stored data from your device.',
+        contactTitle: 'Contact',
+        contactBody: 'For any questions: <a href="mailto:gabriele.monte2@icloud.com">gabriele.monte2@icloud.com</a>'
+      },
+      it: {
+        title: 'Privacy Policy - Echoes',
+        updated: 'Ultimo aggiornamento: marzo 2026',
+        overviewTitle: 'Panoramica',
+        overviewBody: 'Echoes è progettata con la privacy come principio fondamentale. I tuoi ricordi vocali appartengono solo a te.',
+        dataCollectionTitle: 'Raccolta dati',
+        dataCollectionBody: 'Echoes non raccoglie, trasmette né condivide dati personali con terze parti. Non utilizziamo analytics, SDK pubblicitari o strumenti di tracciamento di alcun tipo.',
+        microphoneTitle: 'Microfono',
+        microphoneBody: 'Echoes utilizza il microfono esclusivamente per registrare memo vocali su tua esplicita richiesta. I file audio vengono salvati localmente sul tuo dispositivo e non vengono mai caricati su server esterni.',
+        locationTitle: 'Posizione',
+        locationBody: 'Echoes utilizza il GPS per ancorare i tuoi memo vocali a un luogo specifico. I dati di posizione vengono salvati localmente sul tuo dispositivo e non vengono mai trasmessi al di fuori dell\'app.',
+        icloudTitle: 'iCloud',
+        icloudBody: 'Se hai iCloud abilitato sul tuo dispositivo, Echoes può utilizzare il tuo spazio iCloud privato per eseguire il backup dei dati. Questi dati sono accessibili solo a te e sono regolati dalla privacy policy di Apple.',
+        deletionTitle: 'Eliminazione dei dati',
+        deletionBody: 'Puoi eliminare qualsiasi Echo in qualsiasi momento direttamente dall\'app. Disinstallando l\'app vengono rimossi dal dispositivo tutti i dati salvati localmente.',
+        contactTitle: 'Contatti',
+        contactBody: 'Per qualsiasi domanda: <a href="mailto:gabriele.monte2@icloud.com">gabriele.monte2@icloud.com</a>'
+      },
+      fr: {
+        title: 'Politique de confidentialité - Echoes',
+        updated: 'Dernière mise à jour : mars 2026',
+        overviewTitle: 'Aperçu',
+        overviewBody: 'Echoes est conçue avec la confidentialité comme principe fondamental. Vos souvenirs vocaux n\'appartiennent qu\'à vous.',
+        dataCollectionTitle: 'Collecte des données',
+        dataCollectionBody: 'Echoes ne collecte, ne transmet ni ne partage aucune donnée personnelle avec des tiers. Nous n\'utilisons aucun outil d\'analyse, SDK publicitaire ou système de suivi.',
+        microphoneTitle: 'Microphone',
+        microphoneBody: 'Echoes utilise le microphone uniquement pour enregistrer des mémos vocaux à votre demande explicite. Les fichiers audio sont stockés localement sur votre appareil et ne sont jamais envoyés vers des serveurs externes.',
+        locationTitle: 'Localisation',
+        locationBody: 'Echoes utilise le GPS pour associer vos mémos vocaux à un lieu précis. Les données de localisation sont stockées localement sur votre appareil et ne sont jamais transmises en dehors de l\'application.',
+        icloudTitle: 'iCloud',
+        icloudBody: 'Si iCloud est activé sur votre appareil, Echoes peut utiliser votre stockage iCloud privé pour sauvegarder vos données. Ces données ne sont accessibles qu\'à vous et sont régies par la politique de confidentialité d\'Apple.',
+        deletionTitle: 'Suppression des données',
+        deletionBody: 'Vous pouvez supprimer n\'importe quel Echo à tout moment depuis l\'application. La désinstallation de l\'application supprime toutes les données stockées localement de votre appareil.',
+        contactTitle: 'Contact',
+        contactBody: 'Pour toute question : <a href="mailto:gabriele.monte2@icloud.com">gabriele.monte2@icloud.com</a>'
+      },
+      de: {
+        title: 'Datenschutzerklärung - Echoes',
+        updated: 'Zuletzt aktualisiert: März 2026',
+        overviewTitle: 'Überblick',
+        overviewBody: 'Echoes wurde mit Datenschutz als zentralem Prinzip entwickelt. Deine Sprach-Erinnerungen gehören nur dir.',
+        dataCollectionTitle: 'Datenerhebung',
+        dataCollectionBody: 'Echoes sammelt, überträgt oder teilt keine personenbezogenen Daten mit Dritten. Wir verwenden keinerlei Analyse-Tools, Werbe-SDKs oder Tracking-Technologien.',
+        microphoneTitle: 'Mikrofon',
+        microphoneBody: 'Echoes verwendet das Mikrofon ausschließlich, um auf deine ausdrückliche Anfrage Sprachmemos aufzunehmen. Audiodateien werden lokal auf deinem Gerät gespeichert und niemals auf externe Server hochgeladen.',
+        locationTitle: 'Standort',
+        locationBody: 'Echoes verwendet GPS, um deine Sprachmemos an einen bestimmten Ort zu knüpfen. Standortdaten werden lokal auf deinem Gerät gespeichert und niemals außerhalb der App übertragen.',
+        icloudTitle: 'iCloud',
+        icloudBody: 'Wenn iCloud auf deinem Gerät aktiviert ist, kann Echoes deinen privaten iCloud-Speicher zur Sicherung deiner Daten verwenden. Auf diese Daten kannst nur du zugreifen, und sie unterliegen den Datenschutzrichtlinien von Apple.',
+        deletionTitle: 'Löschen von Daten',
+        deletionBody: 'Du kannst jeden Echo jederzeit direkt in der App löschen. Wenn du die App deinstallierst, werden alle lokal gespeicherten Daten von deinem Gerät entfernt.',
+        contactTitle: 'Kontakt',
+        contactBody: 'Bei Fragen: <a href="mailto:gabriele.monte2@icloud.com">gabriele.monte2@icloud.com</a>'
+      },
+      es: {
+        title: 'Política de privacidad - Echoes',
+        updated: 'Última actualización: marzo de 2026',
+        overviewTitle: 'Resumen general',
+        overviewBody: 'Echoes está diseñada con la privacidad como principio fundamental. Tus recuerdos de voz te pertenecen solo a ti.',
+        dataCollectionTitle: 'Recopilación de datos',
+        dataCollectionBody: 'Echoes no recopila, transmite ni comparte ningún dato personal con terceros. No utilizamos analíticas, SDK publicitarios ni herramientas de seguimiento de ningún tipo.',
+        microphoneTitle: 'Micrófono',
+        microphoneBody: 'Echoes utiliza el micrófono únicamente para grabar notas de voz cuando tú lo solicitas expresamente. Los archivos de audio se almacenan localmente en tu dispositivo y nunca se suben a servidores externos.',
+        locationTitle: 'Ubicación',
+        locationBody: 'Echoes utiliza GPS para vincular tus notas de voz a un lugar específico. Los datos de ubicación se almacenan localmente en tu dispositivo y nunca se transmiten fuera de la aplicación.',
+        icloudTitle: 'iCloud',
+        icloudBody: 'Si tienes iCloud activado en tu dispositivo, Echoes puede utilizar tu almacenamiento privado de iCloud para hacer una copia de seguridad de tus datos. Estos datos solo son accesibles para ti y se rigen por la política de privacidad de Apple.',
+        deletionTitle: 'Eliminación de datos',
+        deletionBody: 'Puedes eliminar cualquier Echo en cualquier momento desde la aplicación. Al desinstalar la app, se eliminan de tu dispositivo todos los datos almacenados localmente.',
+        contactTitle: 'Contacto',
+        contactBody: 'Para cualquier pregunta: <a href="mailto:gabriele.monte2@icloud.com">gabriele.monte2@icloud.com</a>'
+      }
+    };
+
+    const ids = [
+      'title', 'updated', 'overviewTitle', 'overviewBody', 'dataCollectionTitle', 'dataCollectionBody',
+      'microphoneTitle', 'microphoneBody', 'locationTitle', 'locationBody', 'icloudTitle', 'icloudBody',
+      'deletionTitle', 'deletionBody', 'contactTitle', 'contactBody'
+    ];
+
+    function setLanguage(lang) {
+      const content = translations[lang] || translations.en;
+      ids.forEach(id => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.innerHTML = content[id];
+      });
+      document.documentElement.lang = lang;
+      localStorage.setItem('echoes-language', lang);
+    }
+
+    const select = document.getElementById('languageSelect');
+    const savedLang = localStorage.getItem('echoes-language') || 'en';
+    select.value = savedLang;
+    setLanguage(savedLang);
+
+    select.addEventListener('change', (e) => {
+      setLanguage(e.target.value);
+    });
+  </script>
+</body>
+</html>
