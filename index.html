@@ -3,19 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Echoes - Privacy Policy</title>
+  <title>Sonder - Privacy Policy</title>
   <style>
     :root {
       --bg: #0f1115;
       --card: #171a21;
       --muted: #9aa4b2;
       --text: #f5f7fb;
-      --accent: #6ea8fe;
+      --accent: #A0714F;
       --border: #2a3140;
     }
-
     * { box-sizing: border-box; }
-
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -24,12 +22,7 @@
       min-height: 100vh;
       padding: 32px 16px;
     }
-
-    .wrap {
-      max-width: 860px;
-      margin: 0 auto;
-    }
-
+    .wrap { max-width: 860px; margin: 0 auto; }
     .topbar {
       display: flex;
       justify-content: space-between;
@@ -38,14 +31,7 @@
       margin-bottom: 24px;
       flex-wrap: wrap;
     }
-
-    .brand {
-      font-size: 14px;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
+    .brand { font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
     .lang-picker {
       background: var(--card);
       border: 1px solid var(--border);
@@ -55,7 +41,6 @@
       font-size: 15px;
       outline: none;
     }
-
     .card {
       background: rgba(23, 26, 33, 0.92);
       border: 1px solid var(--border);
@@ -64,53 +49,14 @@
       box-shadow: 0 10px 35px rgba(0,0,0,0.28);
       backdrop-filter: blur(8px);
     }
-
-    h1 {
-      font-size: clamp(30px, 5vw, 44px);
-      line-height: 1.05;
-      margin: 0 0 8px;
-    }
-
-    .updated {
-      color: var(--muted);
-      margin-bottom: 28px;
-      font-size: 15px;
-    }
-
-    section + section {
-      margin-top: 24px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
-    }
-
-    h2 {
-      font-size: 20px;
-      margin: 0 0 10px;
-    }
-
-    p {
-      margin: 0;
-      color: #e6ebf3;
-      line-height: 1.7;
-      font-size: 16px;
-    }
-
-    .footer-note {
-      margin-top: 22px;
-      color: var(--muted);
-      font-size: 13px;
-      text-align: center;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
+    h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.05; margin: 0 0 8px; }
+    .updated { color: var(--muted); margin-bottom: 28px; font-size: 15px; }
+    section + section { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--border); }
+    h2 { font-size: 20px; margin: 0 0 10px; }
+    p { margin: 0; color: #e6ebf3; line-height: 1.7; font-size: 16px; }
+    .footer-note { margin-top: 22px; color: var(--muted); font-size: 13px; text-align: center; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
     @media (max-width: 640px) {
       .card { padding: 22px 18px; border-radius: 18px; }
       .topbar { align-items: stretch; }
@@ -121,7 +67,7 @@
 <body>
   <div class="wrap">
     <div class="topbar">
-      <div class="brand">Echoes</div>
+      <div class="brand">Sonder</div>
       <select id="languageSelect" class="lang-picker" aria-label="Select language">
         <option value="en">English</option>
         <option value="it">Italiano</option>
@@ -134,144 +80,139 @@
     <main class="card">
       <h1 id="title"></h1>
       <div class="updated" id="updated"></div>
-
-      <section>
-        <h2 id="overviewTitle"></h2>
-        <p id="overviewBody"></p>
-      </section>
-
-      <section>
-        <h2 id="dataCollectionTitle"></h2>
-        <p id="dataCollectionBody"></p>
-      </section>
-
-      <section>
-        <h2 id="microphoneTitle"></h2>
-        <p id="microphoneBody"></p>
-      </section>
-
-      <section>
-        <h2 id="locationTitle"></h2>
-        <p id="locationBody"></p>
-      </section>
-
-      <section>
-        <h2 id="icloudTitle"></h2>
-        <p id="icloudBody"></p>
-      </section>
-
-      <section>
-        <h2 id="deletionTitle"></h2>
-        <p id="deletionBody"></p>
-      </section>
-
-      <section>
-        <h2 id="contactTitle"></h2>
-        <p id="contactBody"></p>
-      </section>
+      <section><h2 id="overviewTitle"></h2><p id="overviewBody"></p></section>
+      <section><h2 id="dataCollectionTitle"></h2><p id="dataCollectionBody"></p></section>
+      <section><h2 id="microphoneTitle"></h2><p id="microphoneBody"></p></section>
+      <section><h2 id="locationTitle"></h2><p id="locationBody"></p></section>
+      <section><h2 id="speechTitle"></h2><p id="speechBody"></p></section>
+      <section><h2 id="firebaseTitle"></h2><p id="firebaseBody"></p></section>
+      <section><h2 id="icloudTitle"></h2><p id="icloudBody"></p></section>
+      <section><h2 id="deletionTitle"></h2><p id="deletionBody"></p></section>
+      <section><h2 id="contactTitle"></h2><p id="contactBody"></p></section>
     </main>
 
-    <div class="footer-note">Multilingual static HTML page for GitHub Pages.</div>
+    <div class="footer-note">© 2026 Gabriele Monte. All rights reserved.</div>
   </div>
 
   <script>
     const translations = {
       en: {
-        title: 'Privacy Policy - Echoes',
+        title: 'Privacy Policy - Sonder',
         updated: 'Last updated: March 2026',
         overviewTitle: 'Overview',
-        overviewBody: 'Echoes is designed with privacy as a core principle. Your voice memories are yours alone.',
-        dataCollectionTitle: 'Data collection',
-        dataCollectionBody: 'Echoes does not collect, transmit, or share any personal data with third parties. We do not use analytics, advertising SDKs, or tracking tools of any kind.',
+        overviewBody: 'Sonder is designed with privacy as a core principle. Your voice memories are yours alone. We do not collect, sell, or share your personal data with anyone.',
+        dataCollectionTitle: 'Data Collection',
+        dataCollectionBody: 'Sonder does not collect, transmit, or share any personal data with third parties. We do not use advertising SDKs or personal tracking of any kind. Everything stays on your device.',
         microphoneTitle: 'Microphone',
-        microphoneBody: 'Echoes uses the microphone solely to record voice memos at your explicit request. Audio files are stored locally on your device and are never uploaded to external servers.',
+        microphoneBody: 'Sonder uses the microphone solely to record voice memos at your explicit request. Audio files are stored locally on your device and are never uploaded to external servers.',
         locationTitle: 'Location',
-        locationBody: 'Echoes uses GPS to anchor your voice memos to a specific place. Location data is stored locally on your device and is never transmitted outside the app.',
+        locationBody: 'Sonder uses GPS to anchor your voice memos to a specific place. Location data is stored locally on your device and is never transmitted outside the app. Background location is used only to send proximity notifications when you return near a place where you left an Echo.',
+        speechTitle: 'Speech Recognition',
+        speechBody: 'Sonder transcribes your voice on-device using Apple\'s Speech Recognition framework to detect your mood and suggest tags automatically. Transcriptions are stored locally and never sent to external servers.',
+        firebaseTitle: 'Anonymous Zone Counter (Firebase)',
+        firebaseBody: 'Sonder uses Google Firebase Firestore to store an anonymous counter of how many Echoes have been left in a geographic area. Only rounded GPS coordinates and a numeric count are sent — no audio, no transcriptions, no personal identifiers of any kind. This data cannot be linked back to any individual user. You can learn more at <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.',
         icloudTitle: 'iCloud',
-        icloudBody: 'If you have iCloud enabled on your device, Echoes may use your private iCloud storage to back up your data. This data is accessible only to you and is governed by Apple\'s privacy policy.',
-        deletionTitle: 'Data deletion',
-        deletionBody: 'You can delete any Echo at any time from within the app. Uninstalling the app removes all locally stored data from your device.',
+        icloudBody: 'If you have iCloud enabled on your device, Sonder may use your private iCloud storage to back up your data. This data is accessible only to you and is governed by Apple\'s privacy policy.',
+        deletionTitle: 'Data Deletion',
+        deletionBody: 'You can delete any Echo at any time from within the app. Uninstalling the app removes all locally stored data from your device. The anonymous zone counter in Firebase is not linked to your identity and cannot be individually deleted.',
         contactTitle: 'Contact',
-        contactBody: 'For any questions: <a href="mailto:gabriele.monte2@icloud.com">gabriele.monte2@icloud.com</a>'
+        contactBody: 'For any questions: <a href="mailto:gabrielemonte.mi@gmail.com">gabrielemonte.mi@gmail.com</a>'
       },
       it: {
-        title: 'Privacy Policy - Echoes',
+        title: 'Privacy Policy - Sonder',
         updated: 'Ultimo aggiornamento: marzo 2026',
         overviewTitle: 'Panoramica',
-        overviewBody: 'Echoes è progettata con la privacy come principio fondamentale. I tuoi ricordi vocali appartengono solo a te.',
-        dataCollectionTitle: 'Raccolta dati',
-        dataCollectionBody: 'Echoes non raccoglie, trasmette né condivide dati personali con terze parti. Non utilizziamo analytics, SDK pubblicitari o strumenti di tracciamento di alcun tipo.',
+        overviewBody: 'Sonder è progettata con la privacy come principio fondamentale. I tuoi ricordi vocali appartengono solo a te. Non raccogliamo, vendiamo né condividiamo i tuoi dati personali con nessuno.',
+        dataCollectionTitle: 'Raccolta Dati',
+        dataCollectionBody: 'Sonder non raccoglie, trasmette né condivide dati personali con terze parti. Non utilizziamo SDK pubblicitari o tracciamento personale di alcun tipo. Tutto rimane sul tuo dispositivo.',
         microphoneTitle: 'Microfono',
-        microphoneBody: 'Echoes utilizza il microfono esclusivamente per registrare memo vocali su tua esplicita richiesta. I file audio vengono salvati localmente sul tuo dispositivo e non vengono mai caricati su server esterni.',
+        microphoneBody: 'Sonder utilizza il microfono esclusivamente per registrare memo vocali su tua esplicita richiesta. I file audio vengono salvati localmente e non vengono mai caricati su server esterni.',
         locationTitle: 'Posizione',
-        locationBody: 'Echoes utilizza il GPS per ancorare i tuoi memo vocali a un luogo specifico. I dati di posizione vengono salvati localmente sul tuo dispositivo e non vengono mai trasmessi al di fuori dell\'app.',
+        locationBody: 'Sonder utilizza il GPS per ancorare i tuoi memo vocali a un luogo specifico. I dati di posizione vengono salvati localmente e non vengono mai trasmessi al di fuori dell\'app. La posizione in background viene usata solo per le notifiche di prossimità.',
+        speechTitle: 'Riconoscimento Vocale',
+        speechBody: 'Sonder trascrive la tua voce sul dispositivo usando il framework di riconoscimento vocale di Apple per rilevare il mood e suggerire tag. Le trascrizioni sono salvate localmente e non vengono mai inviate a server esterni.',
+        firebaseTitle: 'Contatore Anonimo di Zona (Firebase)',
+        firebaseBody: 'Sonder utilizza Google Firebase Firestore per salvare un contatore anonimo di quanti Echo sono stati lasciati in una zona geografica. Vengono inviati solo coordinate GPS arrotondate e un numero — nessun audio, nessuna trascrizione, nessun identificatore personale. Questi dati non possono essere ricondotti a nessun utente. Maggiori info su <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.',
         icloudTitle: 'iCloud',
-        icloudBody: 'Se hai iCloud abilitato sul tuo dispositivo, Echoes può utilizzare il tuo spazio iCloud privato per eseguire il backup dei dati. Questi dati sono accessibili solo a te e sono regolati dalla privacy policy di Apple.',
-        deletionTitle: 'Eliminazione dei dati',
-        deletionBody: 'Puoi eliminare qualsiasi Echo in qualsiasi momento direttamente dall\'app. Disinstallando l\'app vengono rimossi dal dispositivo tutti i dati salvati localmente.',
+        icloudBody: 'Se hai iCloud abilitato, Sonder può utilizzare il tuo spazio iCloud privato per il backup. Questi dati sono accessibili solo a te e sono regolati dalla privacy policy di Apple.',
+        deletionTitle: 'Eliminazione dei Dati',
+        deletionBody: 'Puoi eliminare qualsiasi Echo in qualsiasi momento dall\'app. Disinstallando l\'app vengono rimossi tutti i dati salvati localmente. Il contatore anonimo su Firebase non è collegato alla tua identità e non può essere eliminato individualmente.',
         contactTitle: 'Contatti',
-        contactBody: 'Per qualsiasi domanda: <a href="mailto:gabriele.monte2@icloud.com">gabriele.monte2@icloud.com</a>'
+        contactBody: 'Per qualsiasi domanda: <a href="mailto:gabrielemonte.mi@gmail.com">gabrielemonte.mi@gmail.com</a>'
       },
       fr: {
-        title: 'Politique de confidentialité - Echoes',
+        title: 'Politique de confidentialité - Sonder',
         updated: 'Dernière mise à jour : mars 2026',
         overviewTitle: 'Aperçu',
-        overviewBody: 'Echoes est conçue avec la confidentialité comme principe fondamental. Vos souvenirs vocaux n\'appartiennent qu\'à vous.',
-        dataCollectionTitle: 'Collecte des données',
-        dataCollectionBody: 'Echoes ne collecte, ne transmet ni ne partage aucune donnée personnelle avec des tiers. Nous n\'utilisons aucun outil d\'analyse, SDK publicitaire ou système de suivi.',
+        overviewBody: 'Sonder est conçue avec la confidentialité comme principe fondamental. Vos souvenirs vocaux n\'appartiennent qu\'à vous.',
+        dataCollectionTitle: 'Collecte de Données',
+        dataCollectionBody: 'Sonder ne collecte, ne transmet ni ne partage aucune donnée personnelle avec des tiers. Nous n\'utilisons aucun SDK publicitaire ni suivi personnel. Tout reste sur votre appareil.',
         microphoneTitle: 'Microphone',
-        microphoneBody: 'Echoes utilise le microphone uniquement pour enregistrer des mémos vocaux à votre demande explicite. Les fichiers audio sont stockés localement sur votre appareil et ne sont jamais envoyés vers des serveurs externes.',
+        microphoneBody: 'Sonder utilise le microphone uniquement pour enregistrer des mémos vocaux à votre demande. Les fichiers audio sont stockés localement et ne sont jamais envoyés vers des serveurs externes.',
         locationTitle: 'Localisation',
-        locationBody: 'Echoes utilise le GPS pour associer vos mémos vocaux à un lieu précis. Les données de localisation sont stockées localement sur votre appareil et ne sont jamais transmises en dehors de l\'application.',
+        locationBody: 'Sonder utilise le GPS pour associer vos mémos vocaux à un lieu précis. Les données de localisation sont stockées localement et ne sont jamais transmises en dehors de l\'application.',
+        speechTitle: 'Reconnaissance Vocale',
+        speechBody: 'Sonder transcrit votre voix sur l\'appareil via le framework d\'Apple pour détecter votre humeur et suggérer des tags. Les transcriptions sont stockées localement.',
+        firebaseTitle: 'Compteur Anonyme de Zone (Firebase)',
+        firebaseBody: 'Sonder utilise Google Firebase Firestore pour stocker un compteur anonyme d\'Echoes laissés dans une zone géographique. Seules des coordonnées GPS arrondies et un nombre sont envoyés — aucun audio, aucune transcription, aucun identifiant personnel. Plus d\'infos sur <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.',
         icloudTitle: 'iCloud',
-        icloudBody: 'Si iCloud est activé sur votre appareil, Echoes peut utiliser votre stockage iCloud privé pour sauvegarder vos données. Ces données ne sont accessibles qu\'à vous et sont régies par la politique de confidentialité d\'Apple.',
-        deletionTitle: 'Suppression des données',
-        deletionBody: 'Vous pouvez supprimer n\'importe quel Echo à tout moment depuis l\'application. La désinstallation de l\'application supprime toutes les données stockées localement de votre appareil.',
+        icloudBody: 'Si iCloud est activé, Sonder peut utiliser votre stockage iCloud privé pour sauvegarder vos données. Seul vous pouvez y accéder.',
+        deletionTitle: 'Suppression des Données',
+        deletionBody: 'Vous pouvez supprimer n\'importe quel Echo à tout moment. La désinstallation supprime toutes les données locales. Le compteur anonyme Firebase n\'est pas lié à votre identité.',
         contactTitle: 'Contact',
-        contactBody: 'Pour toute question : <a href="mailto:gabriele.monte2@icloud.com">gabriele.monte2@icloud.com</a>'
+        contactBody: 'Pour toute question : <a href="mailto:gabrielemonte.mi@gmail.com">gabrielemonte.mi@gmail.com</a>'
       },
       de: {
-        title: 'Datenschutzerklärung - Echoes',
+        title: 'Datenschutzerklärung - Sonder',
         updated: 'Zuletzt aktualisiert: März 2026',
         overviewTitle: 'Überblick',
-        overviewBody: 'Echoes wurde mit Datenschutz als zentralem Prinzip entwickelt. Deine Sprach-Erinnerungen gehören nur dir.',
+        overviewBody: 'Sonder wurde mit Datenschutz als zentralem Prinzip entwickelt. Deine Sprach-Erinnerungen gehören nur dir.',
         dataCollectionTitle: 'Datenerhebung',
-        dataCollectionBody: 'Echoes sammelt, überträgt oder teilt keine personenbezogenen Daten mit Dritten. Wir verwenden keinerlei Analyse-Tools, Werbe-SDKs oder Tracking-Technologien.',
+        dataCollectionBody: 'Sonder sammelt, überträgt oder teilt keine personenbezogenen Daten mit Dritten. Wir verwenden keinerlei Werbe-SDKs oder persönliches Tracking. Alles bleibt auf deinem Gerät.',
         microphoneTitle: 'Mikrofon',
-        microphoneBody: 'Echoes verwendet das Mikrofon ausschließlich, um auf deine ausdrückliche Anfrage Sprachmemos aufzunehmen. Audiodateien werden lokal auf deinem Gerät gespeichert und niemals auf externe Server hochgeladen.',
+        microphoneBody: 'Sonder verwendet das Mikrofon ausschließlich zur Aufnahme von Sprachmemos. Audiodateien werden lokal gespeichert und nie hochgeladen.',
         locationTitle: 'Standort',
-        locationBody: 'Echoes verwendet GPS, um deine Sprachmemos an einen bestimmten Ort zu knüpfen. Standortdaten werden lokal auf deinem Gerät gespeichert und niemals außerhalb der App übertragen.',
+        locationBody: 'Sonder verwendet GPS, um Sprachmemos an einen Ort zu knüpfen. Standortdaten werden lokal gespeichert und nie außerhalb der App übertragen.',
+        speechTitle: 'Spracherkennung',
+        speechBody: 'Sonder transkribiert deine Stimme auf dem Gerät via Apples Framework, um Stimmung und Tags vorzuschlagen. Transkriptionen werden lokal gespeichert.',
+        firebaseTitle: 'Anonymer Zonentracker (Firebase)',
+        firebaseBody: 'Sonder verwendet Google Firebase Firestore, um einen anonymen Zähler von Echoes in einem geografischen Bereich zu speichern. Es werden nur gerundete GPS-Koordinaten und eine Zahl gesendet — keine Audiodaten, keine Transkriptionen, keine persönlichen Identifikatoren. Mehr Infos unter <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.',
         icloudTitle: 'iCloud',
-        icloudBody: 'Wenn iCloud auf deinem Gerät aktiviert ist, kann Echoes deinen privaten iCloud-Speicher zur Sicherung deiner Daten verwenden. Auf diese Daten kannst nur du zugreifen, und sie unterliegen den Datenschutzrichtlinien von Apple.',
-        deletionTitle: 'Löschen von Daten',
-        deletionBody: 'Du kannst jeden Echo jederzeit direkt in der App löschen. Wenn du die App deinstallierst, werden alle lokal gespeicherten Daten von deinem Gerät entfernt.',
+        icloudBody: 'Wenn iCloud aktiviert ist, kann Sonder deinen privaten iCloud-Speicher für Backups nutzen. Nur du hast Zugriff auf diese Daten.',
+        deletionTitle: 'Datenlöschung',
+        deletionBody: 'Du kannst jeden Echo jederzeit löschen. Das Deinstallieren der App entfernt alle lokalen Daten. Der anonyme Firebase-Zähler ist nicht mit deiner Identität verknüpft.',
         contactTitle: 'Kontakt',
-        contactBody: 'Bei Fragen: <a href="mailto:gabriele.monte2@icloud.com">gabriele.monte2@icloud.com</a>'
+        contactBody: 'Bei Fragen: <a href="mailto:gabrielemonte.mi@gmail.com">gabrielemonte.mi@gmail.com</a>'
       },
       es: {
-        title: 'Política de privacidad - Echoes',
+        title: 'Política de privacidad - Sonder',
         updated: 'Última actualización: marzo de 2026',
-        overviewTitle: 'Resumen general',
-        overviewBody: 'Echoes está diseñada con la privacidad como principio fundamental. Tus recuerdos de voz te pertenecen solo a ti.',
-        dataCollectionTitle: 'Recopilación de datos',
-        dataCollectionBody: 'Echoes no recopila, transmite ni comparte ningún dato personal con terceros. No utilizamos analíticas, SDK publicitarios ni herramientas de seguimiento de ningún tipo.',
+        overviewTitle: 'Resumen',
+        overviewBody: 'Sonder está diseñada con la privacidad como principio fundamental. Tus recuerdos de voz te pertenecen solo a ti.',
+        dataCollectionTitle: 'Recopilación de Datos',
+        dataCollectionBody: 'Sonder no recopila, transmite ni comparte ningún dato personal con terceros. No utilizamos SDKs publicitarios ni seguimiento personal. Todo permanece en tu dispositivo.',
         microphoneTitle: 'Micrófono',
-        microphoneBody: 'Echoes utiliza el micrófono únicamente para grabar notas de voz cuando tú lo solicitas expresamente. Los archivos de audio se almacenan localmente en tu dispositivo y nunca se suben a servidores externos.',
+        microphoneBody: 'Sonder utiliza el micrófono únicamente para grabar notas de voz. Los archivos de audio se almacenan localmente y nunca se suben a servidores externos.',
         locationTitle: 'Ubicación',
-        locationBody: 'Echoes utiliza GPS para vincular tus notas de voz a un lugar específico. Los datos de ubicación se almacenan localmente en tu dispositivo y nunca se transmiten fuera de la aplicación.',
+        locationBody: 'Sonder utiliza GPS para vincular tus notas de voz a un lugar. Los datos de ubicación se almacenan localmente y nunca se transmiten fuera de la app.',
+        speechTitle: 'Reconocimiento de Voz',
+        speechBody: 'Sonder transcribe tu voz en el dispositivo usando el framework de Apple para detectar tu estado de ánimo y sugerir etiquetas. Las transcripciones se guardan localmente.',
+        firebaseTitle: 'Contador Anónimo de Zona (Firebase)',
+        firebaseBody: 'Sonder utiliza Google Firebase Firestore para almacenar un contador anónimo de Echoes dejados en una zona geográfica. Solo se envían coordenadas GPS redondeadas y un número — sin audio, sin transcripciones, sin identificadores personales. Más info en <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a>.',
         icloudTitle: 'iCloud',
-        icloudBody: 'Si tienes iCloud activado en tu dispositivo, Echoes puede utilizar tu almacenamiento privado de iCloud para hacer una copia de seguridad de tus datos. Estos datos solo son accesibles para ti y se rigen por la política de privacidad de Apple.',
-        deletionTitle: 'Eliminación de datos',
-        deletionBody: 'Puedes eliminar cualquier Echo en cualquier momento desde la aplicación. Al desinstalar la app, se eliminan de tu dispositivo todos los datos almacenados localmente.',
+        icloudBody: 'Si tienes iCloud activado, Sonder puede usar tu almacenamiento privado de iCloud para copias de seguridad. Solo tú puedes acceder a estos datos.',
+        deletionTitle: 'Eliminación de Datos',
+        deletionBody: 'Puedes eliminar cualquier Echo en cualquier momento. Al desinstalar la app se eliminan todos los datos locales. El contador anónimo de Firebase no está vinculado a tu identidad.',
         contactTitle: 'Contacto',
-        contactBody: 'Para cualquier pregunta: <a href="mailto:gabriele.monte2@icloud.com">gabriele.monte2@icloud.com</a>'
+        contactBody: 'Para cualquier pregunta: <a href="mailto:gabrielemonte.mi@gmail.com">gabrielemonte.mi@gmail.com</a>'
       }
     };
 
     const ids = [
-      'title', 'updated', 'overviewTitle', 'overviewBody', 'dataCollectionTitle', 'dataCollectionBody',
-      'microphoneTitle', 'microphoneBody', 'locationTitle', 'locationBody', 'icloudTitle', 'icloudBody',
-      'deletionTitle', 'deletionBody', 'contactTitle', 'contactBody'
+      'title','updated','overviewTitle','overviewBody','dataCollectionTitle','dataCollectionBody',
+      'microphoneTitle','microphoneBody','locationTitle','locationBody','speechTitle','speechBody',
+      'firebaseTitle','firebaseBody','icloudTitle','icloudBody','deletionTitle','deletionBody',
+      'contactTitle','contactBody'
     ];
 
     function setLanguage(lang) {
@@ -279,20 +220,18 @@
       ids.forEach(id => {
         const el = document.getElementById(id);
         if (!el) return;
-        el.innerHTML = content[id];
+        el.innerHTML = content[id] || '';
       });
       document.documentElement.lang = lang;
-      localStorage.setItem('echoes-language', lang);
+      localStorage.setItem('sonder-language', lang);
     }
 
     const select = document.getElementById('languageSelect');
-    const savedLang = localStorage.getItem('echoes-language') || 'en';
-    select.value = savedLang;
-    setLanguage(savedLang);
-
-    select.addEventListener('change', (e) => {
-      setLanguage(e.target.value);
-    });
+    const saved = localStorage.getItem('sonder-language') || navigator.language.slice(0,2) || 'en';
+    const valid = ['en','it','fr','de','es'].includes(saved) ? saved : 'en';
+    select.value = valid;
+    setLanguage(valid);
+    select.addEventListener('change', e => setLanguage(e.target.value));
   </script>
 </body>
 </html>
